@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>TestPoint</name>
+      <Point>
+        <coordinates>116.397,39.908,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TestLine</name>
+      <LineString>
+        <coordinates>116.397,39.908,0 116.4,39.91,0 116.405,39.907,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>TestPolygon</name>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              116.39,39.90,0 116.41,39.90,0 116.41,39.91,0 116.39,39.91,0 116.39,39.90,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

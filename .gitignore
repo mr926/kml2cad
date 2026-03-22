@@ -1,0 +1,8 @@
+.cache/
+.venv/
+.tools/
+__pycache__/
+build/
+dist/
+*.pyc
+sample_test*.dxf
